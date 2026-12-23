@@ -643,3 +643,7 @@ date,fuel_type,fuel_name,average_price_pence_per_litre,price_readings
 2026-12-21,E5,"Super Unleaded (E5)",166.74,7062
 2026-12-21,B7_STANDARD,"Diesel (B7)",180.23,10252
 2026-12-21,B7_PREMIUM,"Premium Diesel (B7)",200.16,4748
+2026-12-22,E10,"Unleaded (E10)",147.64,8917
+2026-12-22,E5,"Super Unleaded (E5)",166.60,6872
+2026-12-22,B7_STANDARD,"Diesel (B7)",179.94,9611
+2026-12-22,B7_PREMIUM,"Premium Diesel (B7)",199.91,4827
